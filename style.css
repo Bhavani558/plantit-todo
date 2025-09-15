@@ -1,0 +1,161 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  transition: 0.4s ease-in-out;
+}
+
+.container {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 20px 30px;
+  width: 420px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  color: white;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: scale(0.95);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#quote {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+/* Theme Toggle */
+#theme-toggle {
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto 15px auto;
+  transition: 0.3s;
+}
+#theme-toggle:hover {
+  background: #e68900;
+}
+
+/* Progress Bar */
+.progress-bar {
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+#progress-fill {
+  height: 10px;
+  background: #4CAF50;
+  width: 0%;
+  border-radius: 8px;
+  transition: width 0.4s ease;
+}
+
+/* Task Input */
+.task-input {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.task-input input, 
+.task-input button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+.task-input input {
+  flex: 1;
+}
+.task-input button {
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.task-input button:hover {
+  background: #45a049;
+}
+
+/* Task List */
+#task-list {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.1);
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  animation: slideIn 0.4s ease;
+}
+
+@keyframes slideIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.task-text {
+  flex: 1;
+}
+
+.deadline {
+  font-size: 12px;
+  margin-left: 10px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: white;
+}
+
+.deadline.green {
+  background: #4CAF50;
+}
+.deadline.red {
+  background: #f44336;
+}
+
+button.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button.delete-btn:hover {
+  background: #cc0000;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+.dark-mode .container {
+  background: rgba(0,0,0,0.4);
+  color: #eee;
+}
